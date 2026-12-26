@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.saurav.jkbuilder'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.saurav.jkbuilder'
+        minSdk 24
+        // 28 rakha hai taaki app apni files dir se aapt2 binary exec kar sake
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+    // Toolchain files compress na ho
+    androidResources { noCompress 'jar', 'dex', 'p12' }
+}
